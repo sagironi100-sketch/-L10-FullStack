@@ -1,5 +1,11 @@
 # Binaries
 cloudflared.exe
+*.exe
+
+# Wrangler / Cloudflare local state (account id, email, cache)
+.wrangler/
+.dev.vars
+.dev.vars.*
 
 # Environment files
 .env

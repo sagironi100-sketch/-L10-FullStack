@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>שלום מהמחשב שלי | רוני שגיא</title>
+  <style>
+    :root { --cream: #fbf8f1; --green-50: #eef5ef; --green-200: #c3dcc7; --green-700: #3f6b4b; --ink: #26332b; --ink-soft: #55635a; --line: #e4dccb; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 1.5rem;
+      font-family: "Segoe UI", "Noto Sans Hebrew", Arial, sans-serif; line-height: 1.7;
+      color: var(--ink); background: var(--cream);
+    }
+    main {
+      width: min(640px, 100%); background: #fff; border: 1px solid var(--line);
+      border-radius: 18px; padding: 2.5rem 2rem; box-shadow: 0 8px 24px rgba(38, 51, 43, .07);
+    }
+    .badge {
+      display: inline-block; font-size: .85rem; font-weight: 600; color: var(--green-700);
+      background: var(--green-50); border: 1px solid var(--green-200); padding: .2rem .8rem; border-radius: 999px;
+    }
+    h1 { font-family: "David", "Times New Roman", serif; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.25; margin: 1rem 0 .25rem; }
+    .name { font-size: 1.2rem; color: var(--green-700); font-weight: 600; margin: 0 0 1.5rem; }
+    p { color: var(--ink-soft); }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 1.5rem; font-size: .95rem; }
+    .flow span { background: var(--green-50); border: 1px solid var(--green-200); border-radius: 10px; padding: .35rem .75rem; }
+    footer { margin-top: 1.75rem; font-size: .85rem; color: var(--ink-soft); border-top: 1px dashed var(--line); padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">L10 · שלב 4 · Cloudflare Tunnel</span>
+    <h1>שלום מהמחשב שלי!</h1>
+    <p class="name">רוני שגיא</p>
+    <p>
+      הדף הזה מתארח על המחשב האישי שלי, ולא על שרת בענן.
+      שרת HTTP מקומי מגיש אותו מתיקייה אחת בלבד, ו-Cloudflare Tunnel
+      יוצר כתובת ציבורית זמנית כדי שאפשר יהיה לצפות בו מכל מקום.
+    </p>
+    <p>
+      ברגע שאסגור את המנהרה או את השרת המקומי, הדף יפסיק להיות זמין.
+    </p>
+    <div class="flow" aria-label="מסלול הבקשה">
+      <span>הדפדפן שלך</span> ← <span>Cloudflare</span> ← <span>המנהרה</span> ← <span>המחשב שלי</span>
+    </div>
+    <footer>תרגיל L10 Full Stack · אוניברסיטת בר-אילן</footer>
+  </main>
+</body>
+</html>
