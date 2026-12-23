@@ -2,6 +2,9 @@
 cloudflared.exe
 *.exe
 
+# Unredacted screenshot originals (personal browser tabs/bookmarks) - never upload
+.private-originals/
+
 # Wrangler / Cloudflare local state (account id, email, cache)
 .wrangler/
 .dev.vars
